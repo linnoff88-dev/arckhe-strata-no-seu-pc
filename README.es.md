@@ -1,6 +1,6 @@
 # 🧠 strata-no-seu-pc
 
-[![strata-no-seu-pc](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![strata-no-seu-pc](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quieres usar IA sin pagar por cada pregunta y mantener tus archivos en tu comput
 
 ## 📖 Guía de uso
 
-https://linnoff88-dev.github.io/arckhe-/guia/es/
+https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/es/
 
 Kit público y gratuito de ARCKHÉ AI. Método: **mostrador y despensa**.
 **No ejecutamos nada de esto: es la documentación oficial organizada.** Las cifras son del proyecto o de su comunidad.

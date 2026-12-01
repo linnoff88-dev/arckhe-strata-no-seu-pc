@@ -40,7 +40,7 @@ flag ou arquivo (strata launch, strata connect, install.sh, VRAM, SSD, API).
    qual tamanho da TABELA.md cabe, o comando de instalaçêo do sistema dele e "veja TABELA.md". Variáveis `QT_FAKE_RAM_GB`,
    `QT_FAKE_VRAM_GB`, `QT_FAKE_ARCH`, `QT_FAKE_DISCO_GB` para simular. Nêo precisa de teste rodando (o Nei pediu só documentar),
    mas o script tem de passar `bash -n`.
-6. `README.md` curto (PT): o que é, para quem, os arquivos, link do guia `https://linnoff88-dev.github.io/arckhe-/guia/`,
+6. `README.md` curto (PT): o que é, para quem, os arquivos, link do guia `https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/`,
    link oficial do Strata, aviso "nada aqui foi rodado por nós: é a documentaçêo oficial organizada", e a seçêo
    **"O processo, do início ao fim"** (passos numerados com quem faz: 🧠 você · ⚙️ script · 🤖 IA).
 
@@ -49,7 +49,7 @@ Base obrigatória: copie `/home/nmaldaner/.claude/skills/projetos-landing-guia/a
 (edite só conteúdo e placeholders; nenhum `{{...}}` pode sobrar). Leia antes `/home/nmaldaner/.claude/skills/projetos-landing-guia/SKILL.md`
 (seções "Chamada da hero", "Texto breve", "Entendimento em cima, parte técnica embaixo", "Invariantes de design", "Estrutura")
 e `~/projetos/ARCKHÉ-design/regras/chamada.md`. Molde de um guia aprovado ontem: `/home/nmaldaner/projetos/nod-n8n/guia/index.html`.
-- Nome/emoji: `🧠 strata-no-seu-pc`. Repo: https://github.com/linnoff88-dev/strata-no-seu-pc.
+- Nome/emoji: `🧠 strata-no-seu-pc`. Repo: https://github.com/linnoff88-dev/arckhe-strata-no-seu-pc.
 - **h1 pela dor/desejo, em "você", com o método**: "Você paga assinatura de IA e manda seus arquivos para fora. Rode uma IA grande
   no seu PC com **balcêo e despensa**." (`.amb` em "balcêo e despensa"). **lead** (1 parágrafo, branco): o Strata é um motor grátis
   e aberto que roda o Qwen3.8-Flash-Next (modelo de servidor) numa placa de vídeo comum, dividindo o trabalho entre placa, memória
@@ -80,9 +80,9 @@ e `~/projetos/ARCKHÉ-design/regras/chamada.md`. Molde de um guia aprovado ontem
 - Nav: só as seções de entendimento + "Kit (técnico)" → `#tecnico`; ARCKHÉ AI e PRO obrigatórios; botêo GitHub.
 - Footer: pills (Strata, IA local, Qwen3.8, MIT) + link do repo + ARCKHÉ AI.
 - `<title>` e meta description em PT; 3 `<link rel="alternate" hreflang>` para `/guia/`, `/guia/en/`, `/guia/es/` de
-  https://linnoff88-dev.github.io/arckhe-/.
+  https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/arckhe-/.
 - Nada de rolagem horizontal em 360 px. Nêo crie en/ nem es/ ainda.
-- README.md: logo abaixo do `# título`, `[![strata-no-seu-pc](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)`,
+- README.md: logo abaixo do `# título`, `[![strata-no-seu-pc](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/)`,
   depois `**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**`, `## O que é` (mesmo parágrafo
   do #resumo), `## 📖 Guia de uso` com a URL, e "O processo, do início ao fim".
 

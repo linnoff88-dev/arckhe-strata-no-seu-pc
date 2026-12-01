@@ -1,6 +1,6 @@
 # 🧠 strata-no-seu-pc
 
-[![strata-no-seu-pc](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![strata-no-seu-pc](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You want to use AI without paying for every question and keep your files on your
 
 ## 📖 User guide
 
-https://linnoff88-dev.github.io/arckhe-/guia/en/
+https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/en/
 
 Free public kit from ARCKHÉ AI. Method: **counter and pantry**.
 **We did not run anything here: this is the organized official documentation.** Figures come from the project or its community.
