@@ -1,6 +1,6 @@
 # Pedido ao Codex — fase 7: sexta rodada do revisor (últimos defeitos concretos)
 
-Pasta `/home/nmaldaner/projetos/strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/. Nêo diga "testei". Nêo rode o Strata.
+Pasta `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/. Nêo diga "testei". Nêo rode o Strata.
 Cada mudança nos três HTML (PT, en/, es/) e nos .md correspondentes; sem regenerar en/es do zero.
 
 1. **--plan por família** (MODELS.md: `--family qwen|coder|gyro|unsloth|swift|deepseek41`): no passo 3 mostre o comando certo para cada opçêo da

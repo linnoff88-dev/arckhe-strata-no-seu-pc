@@ -1,6 +1,6 @@
 # Pedido ao Codex — fase 5: quarta rodada do revisor (nota 7)
 
-Pasta `/home/nmaldaner/projetos/strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/. Nêo diga "testei". Nêo rode o Strata.
+Pasta `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/. Nêo diga "testei". Nêo rode o Strata.
 Cada mudança nos três HTML (PT, en/, es/) trecho a trecho, sem regenerar en/es.
 
 1. **Rolagem horizontal em 390 px**: o `div.glow` da hero passa da tela (scrollWidth 398). Corrija só o necessário (ex.: `overflow:hidden` no

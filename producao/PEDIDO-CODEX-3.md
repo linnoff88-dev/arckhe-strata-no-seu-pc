@@ -1,6 +1,6 @@
 # Pedido ao Codex — fase 3: segunda rodada do revisor (PT primeiro, depois espelhar em EN/ES à mêo)
 
-Pasta `/home/nmaldaner/projetos/strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/ (inclui agora `docs-oficiais/harness.py.txt`, o código
+Pasta `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/ (inclui agora `docs-oficiais/harness.py.txt`, o código
 oficial do `strata connect`). Nêo diga "testei". Nêo rode o Strata. **Nêo use o tradutor para regenerar en/es do zero**: aplique as mesmas
 mudanças nos três HTML (PT, en/, es/) trecho a trecho, traduzindo só os trechos novos.
 
@@ -32,7 +32,7 @@ mudanças nos três HTML (PT, en/, es/) trecho a trecho, traduzindo só os trech
    Atualize CONECTAR.md igual.
 6. Passo 1: inclua Linux (AppImage) no título ou explique. Dica de acesso: "para começar, deixe em local" + 1 linha por opçêo (local, lan, tailscale,
    cloudflare). Termos: PowerShell (como abrir), release, prompt, DGX Spark (computador compacto da NVIDIA com 128 GB de memória unificada).
-7. Rodapés de fonte: link para FATOS.md e docs-oficiais/ no GitHub (https://github.com/linnoff88-dev/strata-no-seu-pc/blob/main/...).
+7. Rodapés de fonte: link para FATOS.md e docs-oficiais/ no GitHub (https://github.com/linnoff88-dev/arckhe-strata-no-seu-pc/blob/main/...).
 8. Repo: mova `PEDIDO-CODEX-*.md` e `FALHAS.md` para uma pasta `producao/` (fica como registro, fora da raiz). Nêo apague.
 9. Traduza TABELA.md e CONECTAR.md para `TABELA.en.md`, `TABELA.es.md`, `CONECTAR.en.md`, `CONECTAR.es.md` (pelo tradutor central
    `ARCKHÉ-traduz` se preferir) e aponte os links das páginas EN/ES para eles.

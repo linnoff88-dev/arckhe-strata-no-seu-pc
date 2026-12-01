@@ -1,6 +1,6 @@
 # Pedido ao Codex — fase 6: quinta rodada do revisor (nota 7) — fechar as divergências de uma vez
 
-Pasta `/home/nmaldaner/projetos/strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/. Nêo diga "testei". Nêo rode o Strata.
+Pasta `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/. Nêo diga "testei". Nêo rode o Strata.
 Cada mudança nos três HTML (PT, en/, es/) trecho a trecho, sem regenerar en/es.
 
 **Princípio para acabar com a divergência tabela × script:** UMA tabela só, por **RAM lida** (a soma é só referência, diga isso no topo),

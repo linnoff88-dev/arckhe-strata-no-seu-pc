@@ -1,6 +1,6 @@
 # Pedido ao Codex — kit "strata-no-seu-pc" (kit + guia PT)
 
-Você está em `/home/nmaldaner/projetos/strata-no-seu-pc/` (projeto novo do ARCKHÉ, público, grátis em ARCKHÉ AI).
+Você está em `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/` (projeto novo do ARCKHÉ, público, grátis em ARCKHÉ AI).
 Assunto: o **Strata** (github.com/Niko1221/Strata, MIT), motor gratuito e aberto que roda IA grande (Qwen3.8-Flash-Next e
 outros) num PC comum, dividindo o modelo entre placa de vídeo, RAM e SSD. Método do kit: **"balcêo e despensa"** — o que a IA usa
 toda hora fica no balcêo (placa de vídeo); o resto espera na despensa (RAM); o porêo é o SSD (a própria doc usa a cozinha).
@@ -73,7 +73,7 @@ e `~/projetos/ARCKHÉ-design/regras/chamada.md`. Molde de um guia aprovado ontem
 - Divisor `#tecnico` (techhead) "O kit: para quem vai instalar hoje" + "Você nêo precisa desta parte para entender o que está acima".
   Zona técnica: `#kit` (cards para DICAS.md, TABELA.md, CONECTAR.md, checklists/, ferramentas/qual_tamanho.sh no GitHub);
   `#guia` passos `.step` com comandos REAIS: (1) "Vai usar só para conversar no Windows/Mac? Baixe o app" (link da release oficial);
-  (2) descobrir o tamanho: baixar o kit (ZIP `https://github.com/linnoff88-dev/strata-no-seu-pc/archive/refs/heads/main.zip` ou `git clone`)
+  (2) descobrir o tamanho: baixar o kit (ZIP `https://github.com/linnoff88-dev/arckhe-strata-no-seu-pc/archive/refs/heads/main.zip` ou `git clone`)
   e `bash ferramentas/qual_tamanho.sh`; (3) instalar pelo terminal (os comandos oficiais Linux/Mac e PowerShell, iguais ao FATOS.md)
   e `strata launch`; (4) `strata connect` (e `--write`, `--check`); (5) DGX Spark. Explique em meia linha o que é terminal.
   `#dicas` as 20 dicas (acordeêo `<details>` por bloco).

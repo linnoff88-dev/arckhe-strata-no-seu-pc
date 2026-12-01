@@ -1,6 +1,6 @@
 # Pedido ao Codex — fase 4: terceira rodada do revisor
 
-Pasta `/home/nmaldaner/projetos/strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/ (inclui harness.py.txt). Nêo diga "testei". Nêo rode o Strata.
+Pasta `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/`. Fonte: FATOS.md + docs-oficiais/ (inclui harness.py.txt). Nêo diga "testei". Nêo rode o Strata.
 Aplique cada mudança nos três HTML (PT, en/, es/) trecho a trecho (sem regenerar en/es do zero). Rode o NOSSO script com QT_FAKE_* para conferir.
 
 1. `ferramentas/qual_tamanho.sh`: margem nos limiares (MemTotal fica abaixo do pente instalado): r≥30 conta como "32 GB", r≥46 como 48, r≥62 como 64,

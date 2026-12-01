@@ -1,6 +1,6 @@
 # Pedido ao Codex — fase 2: correções do revisor no guia PT e no kit, depois EN/ES
 
-Pasta `/home/nmaldaner/projetos/strata-no-seu-pc/`. Fonte única continua: FATOS.md + docs-oficiais/. Nêo diga "testei".
+Pasta `/home/nmaldaner/projetos/arckhe-strata-no-seu-pc/`. Fonte única continua: FATOS.md + docs-oficiais/. Nêo diga "testei".
 Nêo rode o Strata nem instale nada.
 
 ## A. Correções no PT (guia/index.html e arquivos do kit citados)
