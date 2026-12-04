@@ -60,7 +60,7 @@ It uses its own engine, a separate download that the app and `strata launch` fet
 | 1.75 bpw | 239 GB | perplexity +21%; code and agent text +8.9% and +10.2%; weaker on plain prose |
 | 2.00 bpw | 257 GB | perplexity +16%; code and agent text +8.5% and +5.9% |
 | 2.25 bpw | 274 GB | perplexity +7.7% to +8.3%; code and agent text +3.5% and +2.5% |
-| ISTA-DAS Coder | 191 GB | ISTA-DAS's coding version: 192 of the 384 experts in every layer kept (72 GB of model instead of 138 GB); numbers against the original model are in [DEEPSEEK41.md](DEEPSEEK41.md#the-ista-das-coder) |
+| ISTA-DAS Coder | 191 GB | ISTA-DAS's coding version: 192 of the 384 experts in every layer kept (72 GB of model instead of 138 GB); numbers against the original model are in [DEEPSEEK41.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
 
 The download includes the shared n-gram (Engram) table and the DSpark drafter. Pick 2.25 for coding and agent work if
 you have the disk. Perplexity is measured on a fixed set of 4,995 test texts; lower is closer to the original.
@@ -72,15 +72,15 @@ you have the disk. Perplexity is measured on a fixed set of 4,995 test texts; lo
 | NVIDIA RTX 30, 40 and 50 series, 12 GB or more | Windows, Linux |
 | AMD Radeon AI PRO R9700 | Linux |
 | AMD Ryzen AI Max (Strix Halo, gfx1151, 128 GB unified; 64 GB or more shared with Windows) | Windows |
-| Apple Silicon Mac, 64 GB or more, macOS 15 or newer ([DEEPSEEK_MAC.md](DEEPSEEK_MAC.md); text and pictures) | macOS |
+| Apple Silicon Mac, 64 GB or more, macOS 15 or newer ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/); text and pictures) | macOS |
 
 Tested on an RTX 3060 (Linux), an RTX 5070 (Windows), four R9700 cards (Linux) and a Ryzen AI Max+ 395 with 128 GB unified (Windows:
 14 to 16 tokens a second on code with the default Faster mode, 10 to 11 on chat, 78 tokens a second on a 4K prompt and 109 on
 8K). The RTX 30 kernels were also checked on an RTX A4000. Windows on RTX 30 and the RX 9070 are built but were not run. On a
-Mac it was run on an M5 Max with 128 GB ([DEEPSEEK_MAC.md](DEEPSEEK_MAC.md)). Strix Halo on Linux does not run it yet; on Strix Halo Windows the graphics memory is the RAM, so most of the experts are
+Mac it was run on an M5 Max with 128 GB ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). Strix Halo on Linux does not run it yet; on Strix Halo Windows the graphics memory is the RAM, so most of the experts are
 read from the SSD and an NVMe drive matters.
 
-RTX 40 cards are covered by the engine packages since 0.2.7 (sm_89 code); we have not run one ourselves, see [DEEPSEEK41.md](DEEPSEEK41.md#the-engine-package) for a user's measurement.
+RTX 40 cards are covered by the engine packages since 0.2.7 (sm_89 code); we have not run one ourselves, see [DEEPSEEK41.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) for a user's measurement.
 
 **What you need:** a graphics card with 12 GB or more, 46 GB of RAM at least (64 GB is the tested comfortable size),
 an NVMe SSD, and the disk space above. Setup warns when disk or RAM is short and does not stop you.
@@ -139,9 +139,9 @@ card makes it faster and does not lower the RAM needed, except in low-RAM mode.
 files and keeps in RAM only what the card does not hold. A 32 GB PC with a 24 GB GPU runs Q2_0, IQ2_XS and the Coder
 this way, and a 32 GB PC with a 12 to 16 GB GPU runs the Coder. With a small card most experts come from the SSD and it
 is much slower; setup says so. A source checkout can force the mode with `--low-ram on|off`
-([SOURCE_INSTALL.md](SOURCE_INSTALL.md)). `strata launch` has no `--low-ram` flag.
+([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). `strata launch` has no `--low-ram` flag.
 
-The download is 66 to 76 GB for the three smaller sizes ([details](DETAILS.md#which-model)). The first start also
+The download is 66 to 76 GB for the three smaller sizes ([details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). The first start also
 fetches the MTP draft layer (about 6 GB, 1 GB more with pictures).
 
 ### Pictures
@@ -155,11 +155,11 @@ picture). The rule is the same on NVIDIA and AMD.
 | `--vision off` | no pictures (also "No" in the app and in `strata launch`) |
 | `--vision cpu` / `--vision gpu` | choose the reader |
 
-- **AMD:** `strata-vision-hip` is the card's reader. If it cannot start, Strata uses the CPU reader ([AMD_HIP.md](AMD_HIP.md)).
-- **Mac:** pictures run on the GPU ([MAC.md](MAC.md)).
-- **Intel Arc:** an Arc with 24 GB or more keeps the CPU reader unless you pass `--vision gpu`. A Battlemage card (B580, B70) has pictures off until you pass `--vision on` ([INTEL.md](INTEL.md)).
+- **AMD:** `strata-vision-hip` is the card's reader. If it cannot start, Strata uses the CPU reader ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
+- **Mac:** pictures run on the GPU ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
+- **Intel Arc:** an Arc with 24 GB or more keeps the CPU reader unless you pass `--vision gpu`. A Battlemage card (B580, B70) has pictures off until you pass `--vision on` ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 
-More: [Images](DETAILS.md#images-vision).
+More: [Images](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ### Coder
 
@@ -170,7 +170,7 @@ stored like IQ3_S); shard 1 is **29.6 GB**. A 32 GB RAM computer also needs enou
 read the launch plan.
 
 It is weaker outside code and in languages other than English, Chinese and other CJK text included. For general use,
-or whenever RAM allows, take a size that keeps every expert. More: [details](DETAILS.md#or-the-coder-half-the-experts-for-code).
+or whenever RAM allows, take a size that keeps every expert. More: [details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ```sh
 strata launch --family coder --model IQ1_M
@@ -180,7 +180,7 @@ strata launch --family coder --model IQ1_M
 
 **[Swift 1.5](https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF)** is a fine-tune by UkisAI that
 thinks much shorter before answering, with about the same quality. Speed per token and RAM match the same size of the
-original. Its own license applies. More: [details](DETAILS.md#or-swift-15-a-fine-tune-that-thinks-shorter).
+original. Its own license applies. More: [details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ```sh
 strata launch --family swift --model IQ2_XS
@@ -203,8 +203,8 @@ it keeps as many as fit and reads the rest from the SSD (much slower), and for t
 | **Q8_0** | 188 GB | 120 GiB | ~136 GB | 100% (the reference) |
 
 For comparison, IQ3_S matches the top token of Q8_0 87.7% of the time. Quality numbers, the speed bound and
-NVIDIA, AMD and Intel details are in [QUANTS.md](QUANTS.md); the files are described in [UD-Q4_K_XL](UNSLOTH_Q4.md) and
-[UD-Q6_K_XL](UNSLOTH_Q6.md). Older AMD speeds are in [History](#history--older-measurements).
+NVIDIA, AMD and Intel details are in [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/); the files are described in [UD-Q4_K_XL](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) and
+[UD-Q6_K_XL](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). Older AMD speeds are in [History](#history--older-measurements).
 
 ```sh
 strata launch --family unsloth --model UD-Q5_K_XL
@@ -224,7 +224,7 @@ options and never setup's default. The download includes the 28 GB n-gram table.
 
 Gyro runs on NVIDIA and AMD (experimental), on Intel Arc under Linux, and on Apple Silicon Macs. It reads pictures.
 On an RTX 3060 12 GB and an R9700, Gyro-M decodes 16 to 21% slower than Q2_0. Details, measurements and credit:
-[GYRO.md](GYRO.md). Intel Arc: [INTEL_ARC.md](INTEL_ARC.md). Mac: [MAC.md](MAC.md#gyro-s-and-gyro-m-agentionais-trellis-experts).
+[https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). Intel Arc: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). Mac: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#gyro-s-and-gyro-m-agentionais-trellis-experts).
 
 ```sh
 strata launch --family gyro --model Gyro-S
@@ -243,14 +243,14 @@ strata launch --family gyro --model Gyro-S
 | **NVFP4 (NVIDIA, trained for FP4)** | `NVFP4-QAD` | NVIDIA's retrained model, slightly faster on short prompts | 102 GB (+110 GB of disk to prepare) |
 
 All three need about 80 GB of RAM to keep every expert in RAM, run on NVIDIA cards only and read pictures. RTX 50 cards
-have FP4 tensor cores; other NVIDIA cards run NVFP4 at 8-bit precision. Details and measurements: [NVFP4.md](NVFP4.md).
+have FP4 tensor cores; other NVIDIA cards run NVFP4 at 8-bit precision. Details and measurements: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 **NVFP4-QAD** is NVIDIA's [Qwen3.8-Flash-Next-FP4-Local](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local),
 retrained for 4-bit experts (quantization-aware distillation). Setup downloads NVIDIA's files as they are (102 GB) and
 turns them into a Strata pack on your PC once (20 to 40 minutes, about 110 GB more disk while it runs; the 102 GB can be
 deleted afterwards). Strata does not redistribute NVIDIA's weights. Pictures use the original model's reader file, which
 setup downloads with it. Licenses: NVIDIA Open Model Agreement and Qwen's Community License.
-More: [NVFP4.md](NVFP4.md#nvidias-fp4-local-checkpoint).
+More: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#nvidias-fp4-local-checkpoint).
 
 ```sh
 strata launch --family nvfp4 --model NVFP4
@@ -258,7 +258,7 @@ strata launch --family nvfp4 --model NVFP4
 
 ### OrcaRouter Uncensored IQ3_XXS
 
-For **OrcaRouter's Flash-Next Uncensored IQ3_XXS**, see the [manual compatibility setup](ORCA.md). It needs an explicit
+For **OrcaRouter's Flash-Next Uncensored IQ3_XXS**, see the [manual compatibility setup](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). It needs an explicit
 packing conversion and is not an installer menu option.
 
 ## Qwen3.6-35B-A3B
@@ -285,7 +285,7 @@ the CPU.
 | Radeon AI PRO R9700 (32 GB) | 117.8 tokens/s |
 | RTX 3060 (12 GB), most experts on the CPU | 59.7 tokens/s |
 
-Pictures, parallel requests, full measurements and limits: [QWEN36.md](QWEN36.md).
+Pictures, parallel requests, full measurements and limits: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ```sh
 strata launch --family qwen36 --model UD-Q4_K_XL
@@ -297,7 +297,7 @@ strata launch --family qwen36 --model UD-Q4_K_XL
 - **In the Terminal:** `strata launch` has a Model step with the same list and "Use model files I already have".
   `strata models list` shows what is installed. `strata models import <folder or .gguf> --plan` shows what a set of
   files you already have would become, without changing anything.
-- **From a source checkout only:** `SETUP.bat` or `./setup.sh --setup` adds another model ([SOURCE_INSTALL.md](SOURCE_INSTALL.md)).
+- **From a source checkout only:** `SETUP.bat` or `./setup.sh --setup` adds another model ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 
 Shared files are reused. In the Terminal, choose a model in `strata launch`, pass an explicit family and model, or use a
 saved `--preset`. Add `--restart` when replacing a running launch. Generated `run-<model>` scripts belong to a source
@@ -307,7 +307,7 @@ checkout, not to the installed app.
 
 `--tune quick` and `--tune thorough` measure settings for the selected model, and the app offers tuning too. Results
 depend on the backend and machine. All speed measurements, long-context numbers and estimates for other cards are in
-[DETAILS.md](DETAILS.md#speed-measured). AMD measurements per card are in [AMD_HIP.md](AMD_HIP.md#rdna4-gfx1201).
+[DETAILS.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). AMD measurements per card are in [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#rdna4-gfx1201).
 Measured Strata on your own PC? See [Community benchmark results](COMMUNITY_BENCHMARKS.md).
 
 <a id="how-fast-is-each-size"></a>
@@ -339,7 +339,7 @@ above setup's RAM estimate for 47 GB and was installed with `--model Q2_0 --yes`
 - A token is about three quarters of a word. A 4K prompt reads at 910 to 1,580 tokens/s on the RTX 5070; a 32K prompt takes about 15 seconds with Q2_0.
 - The older NVIDIA `--calibrate` run on the RTX 5070 PC raised Coder speed by 7%.
 
-**Measured on:** AMD Radeon AI PRO R9700 (32 GB), Unsloth files, engines before 0.1.45.3 (conditions in [QUANTS.md](QUANTS.md)).
+**Measured on:** AMD Radeon AI PRO R9700 (32 GB), Unsloth files, engines before 0.1.45.3 (conditions in [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 
 | Size | Story | Code | 32K prompt |
 | --- | ---: | ---: | ---: |

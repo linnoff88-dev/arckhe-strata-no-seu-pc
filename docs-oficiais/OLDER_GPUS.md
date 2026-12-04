@@ -3,9 +3,9 @@
 This page is for people with an NVIDIA card older than the RTX 20 series, an older AMD card, or a Turing card they want to tune.
 For a normal install use the app installer for your hardware or the [Terminal](INSTALL.md#the-terminal). Pascal and Volta use the
 CUDA 12 engine package. The `--cuda`, `--gpus`, `START-HERE.bat` and `UPDATE.bat` examples below are
-[source-setup](SOURCE_INSTALL.md) options, not Terminal launch flags.
+[source-setup](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) options, not Terminal launch flags.
 
-Strata's supported cards are NVIDIA RTX 20 / 30 / 40 / 50 and the AMD cards in [AMD_HIP.md](AMD_HIP.md). The cards below run
+Strata's supported cards are NVIDIA RTX 20 / 30 / 40 / 50 and the AMD cards in [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). The cards below run
 through opt-in, experimental paths that community members wrote and measured. The maintainers own one of these cards, a Tesla
 P100, and test on it. Every other path is compile-checked and unit-tested, and the ready-made engines and their output are
 unchanged. Numbers are the reporters' own, on one machine each, unless the text says the maintainers measured them.
@@ -24,7 +24,7 @@ unchanged. Numbers are the reporters' own, on one machine each, unless the text 
 | Quadro M6000, GTX 900 series (Maxwell) | 5.2 | a source build with CUDA 12.x | Opt-in, one reporter, [below](#maxwell-sm_52). No native half-precision arithmetic. Not in the ready-made CUDA 12 engine |
 | Tesla P100 | 6.0 | the CUDA 12 engine | `__dp4a` emulated (bit-exact); BF16 projections through fp32; seven scheduling switches on by default ([below](#tesla-p100-sm_60)); opt-in `STRATA_Q8_SM60=1` ([below](#pascal-gp100-a-q8_0-decode-kernel-opt-in)) |
 | Tesla P40 / P4, GTX 10 series | 6.1 | the CUDA 12 engine | BF16 projections through fp32 (cuBLAS has no BF16 GEMM there); dense weights dequantized by a wide kernel; expert mode 8 and its own interleaved-matvec table; opt-in `STRATA_DENSE_F32=1` ([below](#tesla-p40-sm_61-what-was-measured-and-changed)) |
-| Tesla V100, Titan V | 7.0 | the CUDA 12 engine | BF16 projections on the FP16 tensor cores; prompt attention on `mma.m8n8k4`; a leaner attention kernel. See [NVIDIA_V100.md](NVIDIA_V100.md) |
+| Tesla V100, Titan V | 7.0 | the CUDA 12 engine | BF16 projections on the FP16 tensor cores; prompt attention on `mma.m8n8k4`; a leaner attention kernel. See [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
 | RTX 20 (Turing) | 7.5 | **supported**, the ready-made engine | opt-in `STRATA_BF16_TC=1` runs the BF16 projections on the FP16 tensor cores |
 
 A card needs enough VRAM to be useful. 12 GB or more is recommended, as for every card. A 2 GB GT 1030 is compute capability 6.1
@@ -34,7 +34,7 @@ too and cannot hold any of the model.
 
 | Cards | Architecture | How it runs |
 | --- | --- | --- |
-| RX 6800 / 6900 series | gfx1030 | setup (`--backend hip`), unvalidated. The #540 attention kernel is the default there (`STRATA_ATTN_PRE75=0` runs the standard kernel). See [AMD_HIP.md](AMD_HIP.md#rdna2-gfx1030) |
+| RX 6800 / 6900 series | gfx1030 | setup (`--backend hip`), unvalidated. The #540 attention kernel is the default there (`STRATA_ATTN_PRE75=0` runs the standard kernel). See [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#rdna2-gfx1030) |
 | RX 6700 XT | gfx1031 | setup (`--backend hip`), unvalidated; used daily by its reporter on one card |
 | RX 5500 XT (RDNA1) | gfx1012 | built by hand: `-DCMAKE_HIP_ARCHITECTURES=gfx1012` (HIP 5.7 or 7) |
 | RX 5700 XT (RDNA1) | gfx1010 | built by hand: `-DCMAKE_HIP_ARCHITECTURES=gfx1010` on ROCm 7.14's `gfx101X-dgpu` wheels; needs `ROCR_VISIBLE_DEVICES=0` on a PC that also has an AMD iGPU |
@@ -69,7 +69,7 @@ choice is made per model, by the oldest card that model runs on:
 - A card is Pascal or Volta: the CUDA 12 engine. Setup says so (`CUDA 12: sm_70 is older than CUDA 13 supports ...`).
 
 Release builds deliver engine components through the signed feed (`strata update`). For a source checkout, `--build` compiles with
-a CUDA 12.x toolkit ([source installation](SOURCE_INSTALL.md)).
+a CUDA 12.x toolkit ([source installation](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 
 ### Opting in
 
@@ -88,7 +88,7 @@ Setting the model up again chooses again (add `--cuda 12` to keep a forced choic
 start (`--gpus`) moves that model to the CUDA 12 engine.
 
 `--cuda 12` is also the way to run Strata with an NVIDIA driver older than 580. The oldest driver the CUDA 12 engine runs on is the
-`min_driver` of its package (575.51 or newer at the moment, as in the Docker `cuda12` image, [DOCKER.md](DOCKER.md)). Setup reads it from
+`min_driver` of its package (575.51 or newer at the moment, as in the Docker `cuda12` image, [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). Setup reads it from
 the installed package or the signed update feed and says it in the "driver too old" stop; `strata update` enforces the same number. NVIDIA's
 own table lets CUDA 12 programs start on older drivers (525 on Linux, 527 on Windows), but the packages are built with CUDA 12.9 and were
 not tested on such drivers, so Strata does not promise that range.
@@ -141,7 +141,7 @@ sums round differently.
 | `STRATA_PROMPT_ATTN_OLD=1` | Volta | off | The decode kernel for prompts instead of the Volta kernel. |
 | `STRATA_ATTN_PRE75=0` | sm_70, gfx103x | on | Turns the #540 attention kernel off. `=1` turns it on for another wave32 AMD card. |
 
-[NVIDIA_V100.md](NVIDIA_V100.md) has the V100 build, its switches and the parity test.
+[https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) has the V100 build, its switches and the parity test.
 
 ## Tesla P100 (sm_60)
 
@@ -149,7 +149,7 @@ On a Tesla P100 the engine turns on seven switches that change only how the work
 same: `STRATA_ADAPT_NOWAIT=1`, `STRATA_ADAPT_LAG=2`, `STRATA_SIDE_MIXER=2`, `STRATA_FUSE_WAIT=2`, `STRATA_B6_MMVQ_ROWS=1`,
 `STRATA_FUSE_DECODE=1` and `STRATA_GR_UP75=1`. `STRATA_SM60_PERF=0` turns the whole set off, and a switch you set yourself, to
 any value, is kept. The set is used when every visible card has compute capability 6.0. The full list and per-switch results are
-in [DETAILS.md](DETAILS.md#rtx-30-series-sm_86-and-tesla-p100-sm_60-bitwise-decode-switches-on-by-default).
+in [DETAILS.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ## Pascal GP100: a Q8_0 decode kernel (opt-in)
 
@@ -305,7 +305,7 @@ existing config; this is not a complete run config:
 
 `STRATA_BF16_TC=1` improved prompt throughput by 20-34% on one Quadro RTX 8000 and changed replies in 3 of 9 paired requests, so
 use it only if different rounding is acceptable. It did not improve decode. Numbers are in the history section. These switches are
-existing code ([gemm.cu](../src/prefill/gemm.cu), [qsa_select.cu](../src/kernels/cuda/qsa_select.cu)), not new kernels.
+existing code ([gemm.cu](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/), [qsa_select.cu](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)), not new kernels.
 
 ## AMD: building gfx906 and gfx1012
 
@@ -314,7 +314,7 @@ Setup does not build these. Build by hand and run `serve/server.py` with a confi
 - **gfx906** (MI50 / MI60 / Radeon VII, wave64): a separate opt-in build, `-DSTRATA_HIP_GFX906=ON
   -DCMAKE_HIP_ARCHITECTURES=gfx906` (not `STRATA_ENABLE_HIP`). Current ROCm no longer ships gfx906 libraries; the reporter used a
   community ROCm 7.14 image. Recipe, kernels and measurements:
-  [AMD_HIP.md](AMD_HIP.md#gfx906-instinct-mi50--mi60-radeon-vii-wave64-built-from-source).
+  [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#gfx906-instinct-mi50--mi60-radeon-vii-wave64-built-from-source).
 - **gfx1012** (RX 5500 XT): the wave32 backend, `-DSTRATA_ENABLE_HIP=ON -DCMAKE_HIP_ARCHITECTURES=gfx1012`. HIP 5.7 (Ubuntu's
   packages) works: older hipBLAS is used through rocBLAS, legacy HIP names and the missing `__syncwarp` are version-gated, and
   RDNA1's missing signed dot4 uses llama.cpp's SDWA sequence (`-DSTRATA_GFX1012_PORTABLE_DOT=ON`: the portable one).
@@ -332,14 +332,14 @@ Dated numbers. Each row is one machine and one engine version, as labelled. They
 
 | Card | Measured on | Result |
 | --- | --- | --- |
-| 2x Tesla P100 | IQ3_S, engine 0.1.39 ([report](../bench/results/2026-10-06-community-2x-p100/README.md), #1157) | prompt 526-532 tok/s; decode 28-32 tok/s at 128K prompt tokens; 3 of 3 needle checks at 122K |
+| 2x Tesla P100 | IQ3_S, engine 0.1.39 ([report](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/), #1157) | prompt 526-532 tok/s; decode 28-32 tok/s at 128K prompt tokens; 3 of 3 needle checks at 122K |
 | PH402 (4 GP100 dies) | IQ3_XXS, engine 0.1.40.2 | decode 28.3 -> 38.9 tok/s with `STRATA_Q8_SM60=1` and a Q8_0 dense shard |
 | Tesla P40 | IQ3_S, engine 0.1.30 (#395) | prompt 217-374 tok/s; decode 30-33 tok/s |
 | Tesla P40 | IQ3_S, engine 0.1.43.1 with the sm_61 changes | prompt 255 tok/s at 565 tokens (was 205); decode 37-38 tok/s (was 34-35); with `STRATA_DENSE_F32=1` 464-474 tok/s at 7K tokens (was 360-432) |
 | V100-PCIE-32GB | UD-IQ4_XS (#600) | prompt 1,123-1,251 tok/s |
 | V100 32GB | IQ2_XS (#540) | prompt +22% |
 | RTX 2080 Ti | Q2_0 (#655) | prompt +15-18% with `STRATA_BF16_TC=1` |
-| RX 6900 XT | IQ3_S ([report](../bench/results/2026-10-04-rdna2-pre75-attention/README.md)) | prompts +4-6% alone, +7-12% with #835 |
+| RX 6900 XT | IQ3_S ([report](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)) | prompts +4-6% alone, +7-12% with #835 |
 | RX 5500 XT, 8 GB | IQ3_S, 8K prompt (#442) | decode 15.3 tok/s |
 | RX 5700 XT, 8 GB | Coder IQ1_M, 32K context | prompt 115 / 144 / 149 tok/s and decode 18.0 / 20.3 / 23.3 tok/s at 4K / 16K / 30K; 6 of 6 needle checks; 607 of 12,288 experts in VRAM |
 | 2x MI50 | Coder IQ1_M, 128K context (#677) | decode 50.1 / 47.8 / 45.7 tok/s at 4K / 32K / 128K; prompt about 520 tok/s |
@@ -362,7 +362,7 @@ GPU time per verify window: dense projections 19.2 -> 11.2 ms, head 4.25 -> 2.1 
 10.7K). Locking clocks at 1050 MHz took one case from 25.0 to 29.1 tok/s at 10.7K context.
 
 **Tesla P40 sm_61 kernels.** Measured on: one Tesla P40 24 GB in a 20-vCPU VM (Xeon E5-2695 v4, 98 GB RAM), CUDA 12.4 (cuBLAS
-12.4.5.8), IQ3_S with MTP (`--spec 4`), int8 KV, `--max-context 262144`, engine 0.1.43.1 ([report](../bench/results/2026-10-12-p40-sm61-kernels/README.md)).
+12.4.5.8), IQ3_S with MTP (`--spec 4`), int8 KV, `--max-context 262144`, engine 0.1.43.1 ([report](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 
 | Change | Result on the P40 |
 | --- | --- |

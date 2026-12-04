@@ -1,9 +1,9 @@
 # Troubleshooting
 
 This page is for anyone whose install or startup fails, or whose answers go wrong. Find your symptom below. Each entry gives one fix.
-Start from the route you installed: [desktop app or Terminal](INSTALL.md), or [source checkout](SOURCE_INSTALL.md).
+Start from the route you installed: [desktop app or Terminal](INSTALL.md), or [source checkout](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 The normal release uses the app or `strata launch` and needs no `.bat` file. Detailed engine errors are in the
-[engine reference](DETAILS.md#troubleshooting).
+[engine reference](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 **Quick check.** Run these and keep the output for a bug report:
 
@@ -54,10 +54,10 @@ numbers; see [updating](INSTALL.md#updating) and the [release notes](https://git
 Stop the model, then use the app's rollback control or `strata components rollback`. An update keeps the engine it
 replaced (one generation, about 210 MiB). Source-checkout engines use a separate rollback workflow, in `engine\.previous`:
 `python setup.py --rollback-engine` puts the old one back and keeps the newer one there, so run it again to go forward
-(#670). It is described in [source setup](SOURCE_INSTALL.md).
+(#670). It is described in [source setup](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 **On a Mac: "Strata is damaged and can't be opened", "cannot be opened", or "unidentified developer".**
-Check first that the download is for Apple Silicon and that macOS is 15 or newer ([Mac installation](MAC.md#the-desktop-app-and-strata-launch-on-a-mac)).
+Check first that the download is for Apple Silicon and that macOS is 15 or newer ([Mac installation](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 Nothing is wrong with the file if the message is only about the developer: macOS marks everything a browser downloads, and
 only lets a marked program run if Apple has checked it. Strata's release builds are checked by Apple ("notarised"): drag
 Strata onto Applications and open it; the first time, macOS asks "Are you sure you want to open it?" and you press Open. A
@@ -73,7 +73,7 @@ System Settings > Privacy & Security and press "Open Anyway" next to the message
 file you downloaded from the official release; a warning alone does not show that a file is safe or intact. Installs made
 with `curl ... | sh` carry no mark and need none of this. To see which kind you have: `spctl -a -vv /Applications/Strata.app`
 answers "accepted" and "Notarized Developer ID" for a notarised build. How the builds are signed is in
-[Mac packaging](../packaging/mac/README.md).
+[Mac packaging](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 **The Linux AppImage does not open.**
 Make the downloaded file executable. It may need FUSE 2 (`libfuse2` on Ubuntu 22.04, `libfuse2t64` on newer Ubuntu;
@@ -116,7 +116,7 @@ no fixed startup time. The engine reads 34-55 GB into RAM, and the second start 
 cache. Watch progress and the engine log. If memory pressure is high, close memory-heavy programs and try a
 smaller model or context. DeepSeek V4.1-Flash needs 46 GB of RAM at least ([model page](MODELS.md#deepseek-v41-flash));
 `strata launch --plan --family deepseek41 --model ist-das-2.00bpw` shows what your computer is missing.
-Started from Task Scheduler, a start can be 24x slower: see [Running it at startup](DETAILS.md#running-it-at-startup-task-scheduler).
+Started from Task Scheduler, a start can be 24x slower: see [Running it at startup](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 On Linux the engine asks the kernel to read the model files ahead (a cold start went from ~920 s to 70 s on one PC);
 `STRATA_READ_AHEAD=0` turns that off. With transparent huge pages on `always`, the arena does not ask for `MADV_HUGEPAGE`
 on top (a fragmented machine spent minutes compacting memory, #771); `STRATA_NO_ARENA_THP=1` skips that request on any setting.
@@ -175,7 +175,7 @@ memory stays; a card that also draws the desktop can freeze or slow to a few tok
 has no picture reader). Switch pictures on in the app or on the Pictures step of `strata launch` (`--vision on|gpu|cpu`);
 in a source checkout run setup again with `--vision yes` (or `--vision gpu` / `--vision cpu`). Pictures are on by default
 wherever a model can read them, and `--vision off` (source setup: `--vision no`) turns them off; that is different from
-optional [image generation](IMAGES.md). The reader runs on the CPU under 24 GB of graphics memory and on the card from
+optional [image generation](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). The reader runs on the CPU under 24 GB of graphics memory and on the card from
 24 GB, on NVIDIA and AMD cards. Pictures that take several seconds (about 3 s at 300 image tokens on 8 cores, more with more
 tokens) are read by the encoder on the CPU; `--vision gpu` (NVIDIA and AMD, ~1.4 GB of VRAM) makes it 0.1-0.5 s. On AMD the
 card's reader is `strata-vision-hip`; if it cannot start, the server prints "the GPU picture reader did not start (...);
@@ -339,17 +339,17 @@ in order, one at a time, and tell us what changed:
    test.
 
 **Large pinned host allocations fail on ROCm although RAM is free.**
-See [AMD_HIP.md](AMD_HIP.md#model-and-serving-configuration): the mapped expert mode avoids the full pinned arena.
+See [AMD_HIP.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/): the mapped expert mode avoids the full pinned arena.
 
 **"verify: timed out at layer N" or "no progress for 60 s" on AMD (Linux), mostly with `--mmap-experts`.**
 Two reports fixed it with `"GPU_PINNED_MIN_XFER_SIZE": "1048576"` (RX 6800) or `"HSA_USERPTR_FOR_PAGED_MEM": "0"` (two
 R9700) in the `env` block of the server JSON, then a restart. Experimental, one machine each; on a systemd unit use
-`MemoryMax`, not `MemoryHigh`. Details: [AMD_HIP.md](AMD_HIP.md#linux-verify-timeouts-while-the-kernel-reclaims-host-memory).
+`MemoryMax`, not `MemoryHigh`. Details: [AMD_HIP.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ## Source-checkout problems
 
 Python/venv, CUDA compiler versions, ROCm builds, `UPDATE.bat`, `update.sh` and generated `run-<model>` scripts
-belong to [SOURCE_INSTALL.md](SOURCE_INSTALL.md); the entries above marked "source checkout" are the common ones. Use the
+belong to [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/); the entries above marked "source checkout" are the common ones. Use the
 backend guide for build prerequisites. If `git pull` fails in an old clone, see the `UPDATE.bat` entry above and do not
 overwrite local branches or edits just to make `git pull` succeed.
 
@@ -369,5 +369,5 @@ overwrite local branches or edits just to make `git pull` succeed.
 Look through a log before you send it, and never send an API key. Include model and quantization, OS, GPU/VRAM, RAM,
 driver, install route (app, Terminal or the installer), Strata and engine versions, exact command, expected result and
 actual error. Open an [issue](https://github.com/Niko1221/Strata/issues) and attach the log. Follow
-[CONTRIBUTING.md](../CONTRIBUTING.md). The full table of error messages, with the older engine fixes, is in the
-[details](DETAILS.md#troubleshooting).
+[CONTRIBUTING.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). The full table of error messages, with the older engine fixes, is in the
+[details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).

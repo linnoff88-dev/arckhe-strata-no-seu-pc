@@ -2,7 +2,7 @@
 
 This page is for anyone who uses the installed Terminal. One command chooses a model, tunes it, starts serving and
 opens a monitor. It also connects your coding apps. Text previews of the screens are in
-[docs/terminal-previews/](terminal-previews/) (`launch-*.txt`).
+[docs/https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) (`launch-*.txt`).
 
 ## Quick start
 
@@ -33,7 +33,7 @@ irm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/
 ```
 
 More in [INSTALL.md](INSTALL.md#the-terminal). The installer needs no administrator rights and puts `strata` on your PATH.
-How far to trust a piped installer is in [SECURITY.md](../SECURITY.md). The engine (the part that talks to your graphics
+How far to trust a piped installer is in [SECURITY.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). The engine (the part that talks to your graphics
 card) comes with the first model: `strata launch` fetches the one for your card from the same release, checks its signature
 and test-starts it before using it.
 
@@ -69,7 +69,7 @@ and test-starts it before using it.
 Keys: arrows choose, Enter goes on, Esc goes back, `?` explains the screen, `q` leaves.
 
 With two or more usable graphics cards the Model step also asks for a role per card (M main, H helper, O off). On the command
-line, `--gpu-roles 1=main,0=helper` does the same ([MULTI_GPU.md](MULTI_GPU.md)).
+line, `--gpu-roles 1=main,0=helper` does the same ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)).
 
 ## Flags
 
@@ -99,7 +99,7 @@ strata launch --show-key
 | `--gpu LIST`, `--gpu-roles LIST` | Which cards to use, and a role per card. |
 | `--tune quick\|thorough\|skip`, `--tune-allow-small`, `--retune` | Tuning. `--retune` measures again; a model tuned before for the same choices on this computer reuses the stored result. |
 | `--set KEY=VALUE` | An advanced engine setting or `STRATA_*` variable (repeatable). Unknown names get a warning. |
-| `--pool-cores LIST` | Experimental: pin CPU workers to these logical processors, for example `2-14:2` ([DETAILS.md](DETAILS.md)). |
+| `--pool-cores LIST` | Experimental: pin CPU workers to these logical processors, for example `2-14:2` ([https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). |
 | `--access local\|lan\|cloudflare\|tailscale`, `--port N` | Who can reach the server. |
 | `--api-key KEY`, `--api-key-env NAME`, `--new-key`, `--no-api-key` | The key clients must send. |
 | `--save-preset NAME`, `--list-presets`, `--delete-preset NAME` | Presets. |
@@ -150,7 +150,7 @@ strata launch --family deepseek41 --model ist-das-2.00bpw
 
 - The context is 8192 tokens (8K), the size the engine was checked at.
 - `--speed faster|full` picks how many of the model's 6 experts it uses per word. Faster uses 5 (a small quality change, usually not noticeable) and is the default on a PC with 16 GB of graphics memory or less and on PCs whose graphics share the computer's memory. Full uses all 6. `--full-quality` is the same as `--speed full`. Both need DeepSeek engine 0.1.50 or newer, which `strata launch` fetches. The engine's own flag is `--experts N`.
-- It answers one request at a time. `--parallel 2` to `8` answers that many conversations at the same time (off unless you ask); `--plan --parallel 4` says what it does and the numbers it was measured with, and [DEEPSEEK41.md](DEEPSEEK41.md#several-conversations-at-once---parallel) has the rest.
+- It answers one request at a time. `--parallel 2` to `8` answers that many conversations at the same time (off unless you ask); `--plan --parallel 4` says what it does and the numbers it was measured with, and [DEEPSEEK41.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) has the rest.
 - It reads pictures (on by default) with the engine's own vision tower, loaded with the model; `--vision off` turns them off. Setup fetches the tower's weights (mmproj-BF16.gguf, 1 GB) with the other shared files and packs them with the model.
 - `--tune` runs DeepSeek's own short tuner (drafter on or off, CPU threads), not the Qwen tuner.
 - `--model-path DIR` starts from the shards you already have.
@@ -233,7 +233,7 @@ The exit code is 0 and nothing is started.
 
 - **Intel Arc:** the Terminal downloads the released Linux SYCL engine, but its model preparation for Arc is a container build that it does not
   run. If the model's files and prepared pack are already on disk, `strata launch` writes the run settings itself. Otherwise it reports the preparation problem. Use
-  [Intel setup](INTEL_ARC.md) for the preparation route.
+  [Intel setup](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) for the preparation route.
 - **Mixed makes:** one engine drives the cards of one make (CUDA: NVIDIA, HIP: AMD). Only those cards are offered, and a model is never
   split across makes. Two models at once, one per make, is not supported. If the other make has the bigger card, you get one line saying so.
 

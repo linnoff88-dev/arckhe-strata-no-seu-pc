@@ -1,6 +1,6 @@
 # 🧠 strata-no-seu-pc
 
-[![strata-no-seu-pc](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/es/)
+[![strata-no-seu-pc](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

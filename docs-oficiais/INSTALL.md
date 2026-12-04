@@ -13,17 +13,17 @@ install does not need a source checkout or a startup `.bat` file.
 | DeepSeek V4.1-Flash | Pick it in the app, or run `strata launch --family deepseek41` ([model page](MODELS.md#deepseek-v41-flash)) |
 
 [Requirements](#what-you-need) · [Desktop app](#the-app) · [Terminal](#the-terminal) ·
-[Update](#updating) · [Files and folders](#where-things-are-stored) · [Build from source](SOURCE_INSTALL.md)
+[Update](#updating) · [Files and folders](#where-things-are-stored) · [Build from source](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)
 
 ## What you need
 
 | Computer | Guide |
 | --- | --- |
 | Windows 10/11 or Linux x86-64 with an NVIDIA RTX GPU | Use the app or the Terminal. The engine for your card is downloaded for you. [Older NVIDIA cards](OLDER_GPUS.md) use the CUDA 12 engine. DeepSeek V4.1-Flash runs on RTX 30, 40 and 50 cards in the app and the Terminal. |
-| Windows or Linux x86-64 with a supported AMD Radeon | [AMD guide](AMD_HIP.md), including the card-to-package table. DeepSeek V4.1-Flash runs on the Radeon AI PRO R9700 under Linux, in the app and the Terminal. |
-| Linux x86-64 with Intel Arc | [Intel Arc guide](INTEL_ARC.md); install the driver/compute runtime and check model preparation requirements |
-| Apple Silicon Mac, macOS 15 or newer | [Mac guide](MAC.md). Intel Macs are not supported by the Mac package. |
-| AMD Ryzen AI Max / Strix Halo | [Strix Halo guide](STRIX_HALO.md) |
+| Windows or Linux x86-64 with a supported AMD Radeon | [AMD guide](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/), including the card-to-package table. DeepSeek V4.1-Flash runs on the Radeon AI PRO R9700 under Linux, in the app and the Terminal. |
+| Linux x86-64 with Intel Arc | [Intel Arc guide](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/); install the driver/compute runtime and check model preparation requirements |
+| Apple Silicon Mac, macOS 15 or newer | [Mac guide](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). Intel Macs are not supported by the Mac package. |
+| AMD Ryzen AI Max / Strix Halo | [Strix Halo guide](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
 | NVIDIA DGX Spark (Linux ARM64) | [DGX Spark guide](DGX_SPARK_LINUX.md). Use the Terminal; there is no desktop app for ARM64 Linux. |
 
 Memory and disk needs depend on the **model, quantization, context and enabled features**. Check
@@ -41,7 +41,7 @@ hardware drivers. Models and updates need an internet connection to download.
    - **Windows:** run `Strata-0.2.13-windows-x64-setup.exe`. It installs for your user and needs no administrator rights.
    - **Linux:** make `Strata-0.2.13-linux-x86_64.AppImage` executable, then open it. If FUSE is unavailable, run the
      downloaded file with `--appimage-extract-and-run`. [Linux help](TROUBLESHOOTING.md).
-   - **Mac:** open `Strata-0.2.13-macos-arm64.dmg`, drag Strata into Applications, then open it. [Mac help](MAC.md).
+   - **Mac:** open `Strata-0.2.13-macos-arm64.dmg`, drag Strata into Applications, then open it. [Mac help](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 3. On Windows and Linux the installer has no engine inside. On first start the app shows the engine for your
    graphics card with its size and one **Download** button, with progress and resume. If you already downloaded the
    engine file, choose **I already have the file** and it installs without internet. The Mac file keeps its small
@@ -52,7 +52,7 @@ hardware drivers. Models and updates need an internet connection to download.
 
 The `strata-engine-…` and `strata-control-…` archives on the release page are components, not installers. The
 installer is the same file for a first install and for an update. There is no Intel desktop installer yet; Intel Arc
-runs on Linux only, through the [Terminal](INTEL_ARC.md).
+runs on Linux only, through the [Terminal](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 The first launch can take time to check and prepare large model files. Watch its progress and logs; there is no fixed
 startup time for every model or computer. Closing the desktop app stops its managed engine.
@@ -104,7 +104,7 @@ strata launch --stop
 
 If a model is already running with different settings, add `--restart` to replace that run; `--yes` alone does not
 restart it. A restart interrupts current answers. See [all launch options](TERMINAL_LAUNCH.md),
-[advanced Terminal commands](TERMINAL.md), and [agent setup](AI_SETUP.md).
+[advanced Terminal commands](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/), and [agent setup](AI_SETUP.md).
 
 ## Updating
 
@@ -127,8 +127,8 @@ In a script nothing is asked: `--yes` alone never stops a model (exit 7, nothing
 and `--start-again` starts it again afterwards (exit 8 if it did not start again). The next Terminal command uses the updated
 Control component. The app, Control and engine have separate version numbers, so they can differ.
 
-Use `strata components rollback` to return to the previous engine. See [update details](../packaging/UPDATES.md).
-Source checkouts have a [separate update workflow](SOURCE_INSTALL.md#updating).
+Use `strata components rollback` to return to the previous engine. See [update details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
+Source checkouts have a [separate update workflow](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#updating).
 
 ## Where things are stored
 
@@ -147,8 +147,8 @@ See [model discovery](TERMINAL_LAUNCH.md#models-you-already-have).
 
 ## More options
 
-- [Docker](DOCKER.md)
-- [Build or run from a source checkout](SOURCE_INSTALL.md)
-- [Multiple GPUs](MULTI_GPU.md)
+- [Docker](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)
+- [Build or run from a source checkout](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)
+- [Multiple GPUs](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)
 - [Troubleshooting and logs](TROUBLESHOOTING.md)
 - [Model compatibility](MODELS.md)

@@ -54,8 +54,8 @@ what is new, so follow-ups start in seconds.
 
 ## More
 
-The [details](DETAILS.md#how-it-works) explain every part and its numbers, and the
-[paper](paper/Strata-Paper.pdf) tells the whole story, with the measurements behind it.
+The [details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) explain every part and its numbers, and the
+[paper](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) tells the whole story, with the measurements behind it.
 
 ## Credits
 
@@ -66,8 +66,8 @@ The [details](DETAILS.md#how-it-works) explain every part and its numbers, and t
   [eddoursul/Strata](https://github.com/eddoursul/Strata)). Their licenses apply to the model files.
 - Built with parts of [llama.cpp / ggml](https://github.com/ggml-org/llama.cpp) (MIT). Ideas from
   [Splash](https://github.com/incoai/splash), [ninfer](https://github.com/Neroued/ninfer) and
-  [HyperQwen](https://github.com/syv-ai/HyperQwen). More in the [details](DETAILS.md#credits-and-licenses).
-- The AMD (HIP) backend: [AMD_HIP.md](AMD_HIP.md) names the contributors and the machines it was validated on.
+  [HyperQwen](https://github.com/syv-ai/HyperQwen). More in the [details](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
+- The AMD (HIP) backend: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) names the contributors and the machines it was validated on.
 
 ## License
 

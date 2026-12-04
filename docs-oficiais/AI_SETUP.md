@@ -10,15 +10,15 @@ one; do not start from a source checkout.
   engine: on first start the app shows the engine for the user's graphics card and downloads it, or installs a file the
   user already has ("I already have the file"). Details: [INSTALL.md](INSTALL.md).
 
-Model availability, provider preference and API details are in [AI_REFERENCE.md](AI_REFERENCE.md).
+Model availability, provider preference and API details are in [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ## 1. Check the computer and the requested model
 
 - Check OS, CPU architecture, graphics cards, driver, available RAM/VRAM and free disk space.
 - Use the [hardware guides](INSTALL.md#what-you-need). Linux and Windows packages are x86-64; Mac packages are
   Apple Silicon and need macOS 15 or newer. Older GPUs, Intel Arc and low-memory machines have specific limits.
-- Model support is separate from hardware support. <!-- cap:summary:qwen36 -->Qwen3.6-35B-A3B runs in the desktop app and in the Terminal. Hardware: NVIDIA on Windows; NVIDIA on Linux; AMD on Windows; AMD on Linux. Package present but not tested: NVIDIA DGX Spark. Does not run on: Intel Arc on Linux, Apple silicon. Per-hardware limits and measurements: [CAPABILITIES.md](CAPABILITIES.md#qwen36).<!-- /cap -->
-  <!-- cap:summary:deepseek41 -->DeepSeekV4.1-Flash-1017 runs in the desktop app and in the Terminal. Hardware: NVIDIA on Windows (RTX 30, 40 and 50); NVIDIA on Linux (RTX 30, 40 and 50); NVIDIA DGX Spark (GB10); AMD on Windows (Ryzen AI Max / Strix Halo, gfx1151); AMD on Linux (Radeon AI PRO R9700); Apple silicon (64 GB or more, macOS 15 or newer). Does not run on: Intel Arc on Linux. Per-hardware limits and measurements: [CAPABILITIES.md](CAPABILITIES.md#deepseek41).<!-- /cap -->
+- Model support is separate from hardware support. <!-- cap:summary:qwen36 -->Qwen3.6-35B-A3B runs in the desktop app and in the Terminal. Hardware: NVIDIA on Windows; NVIDIA on Linux; AMD on Windows; AMD on Linux. Package present but not tested: NVIDIA DGX Spark. Does not run on: Intel Arc on Linux, Apple silicon. Per-hardware limits and measurements: [CAPABILITIES.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).<!-- /cap -->
+  <!-- cap:summary:deepseek41 -->DeepSeekV4.1-Flash-1017 runs in the desktop app and in the Terminal. Hardware: NVIDIA on Windows (RTX 30, 40 and 50); NVIDIA on Linux (RTX 30, 40 and 50); NVIDIA DGX Spark (GB10); AMD on Windows (Ryzen AI Max / Strix Halo, gfx1151); AMD on Linux (Radeon AI PRO R9700); Apple silicon (64 GB or more, macOS 15 or newer). Does not run on: Intel Arc on Linux. Per-hardware limits and measurements: [CAPABILITIES.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).<!-- /cap -->
   DeepSeekV4.1-Flash-1017 (`--family deepseek41`) has three sets: 1.75 bpw (239 GB of disk),
   2.00 bpw (257 GB) and 2.25 bpw (274 GB), and for a 12 GB card it needs 46 to 64 GB of RAM. The context is 8K.
   `--speed faster|full` (or `--full-quality`) chooses how many experts it uses per word; Faster is the default on a
@@ -75,7 +75,7 @@ strata launch --family qwen --model q2_0 --context 32k --plan --output json
 
 Check the resolved family, model, storage folder, context, picture reader and missing downloads. If the plan names
 an unavailable backend, do not continue as though compatibility were confirmed. Intel Arc has a released Linux
-engine, but model preparation still has special requirements: [INTEL_ARC.md](INTEL_ARC.md).
+engine, but model preparation still has special requirements: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 ## 4. Start it
 
@@ -166,7 +166,7 @@ Stop active models before `strata update`. Very old Terminals require rerunning 
 
 ## 8. Source-only and unsupported setups
 
-A source build is a separate workflow: [SOURCE_INSTALL.md](SOURCE_INSTALL.md). `START-HERE.bat`, `SETUP.bat`,
+A source build is a separate workflow: [https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/). `START-HERE.bat`, `SETUP.bat`,
 `UPDATE.bat`, `setup.sh` and generated `run-<model>` scripts belong to that workflow. Do not pass their flags to
 `strata launch`, promise a source build will support an unknown model, or describe a source-only command as an
 installed-app command. If a required backend or artifact is missing, say exactly what is missing.

@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/Niko1221/Strata/releases/latest"><img src="https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887" alt="Baixar o Strata"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Niko1221/Strata" alt="Licença MIT"></a>
+  <a href="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/"><img src="https://img.shields.io/github/license/Niko1221/Strata" alt="Licença MIT"></a>
   <a href="https://github.com/sponsors/Niko1221"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=fff" alt="Apoie o Strata no GitHub Sponsors"></a>
   <a href="https://buymeacoffee.com/strataengine"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=000" alt="Apoie o Strata no Buy Me a Coffee"></a>
 </p>
@@ -30,30 +30,30 @@
 Recomendamos **primeiro a ISTA-DASLab**, depois a **Unsloth** e outros provedores, quando um modelo compatível cabe na memória.
 
 <details>
-<summary><img src="docs/media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen3.8-Flash-Next</b></summary>
+<summary><img src="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen3.8-Flash-Next</b></summary>
 
 | Provedor | Opções |
 | --- | --- |
-| **ISTA-DASLab · recomendado** | Q2\_0, IQ2\_XS, IQ3\_XXS, IQ3\_S. [Coder: IQ1\_M](docs/MODELS.md#coder) para programar. |
+| **ISTA-DASLab · recomendado** | Q2\_0, IQ2\_XS, IQ3\_XXS, IQ3\_S. [Coder: IQ1\_M](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) para programar. |
 | **Unsloth** | UD-IQ4\_XS, UD-Q4\_K\_XL, UD-Q5\_K\_XL, UD-Q6\_K\_XL, Q8\_0 |
 | **Gyro · agentionai** | [Gyro-S, Gyro-M](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF). Usa menos memória, mas é mais lento. |
-| **Outras opções** | [Swift 1.5](docs/MODELS.md#swift-15), [NVFP4](docs/NVFP4.md), [OrcaRouter](docs/ORCA.md) |
+| **Outras opções** | [Swift 1.5](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/), [NVFP4](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/), [OrcaRouter](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
 
-[Compare tamanhos, necessidades de memória e compatibilidade](docs/MODELS.md).
+[Compare tamanhos, necessidades de memória e compatibilidade](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 </details>
 
 <details>
-<summary><img src="docs/media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen3.6-35B-A3B</b></summary>
+<summary><img src="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen3.6-35B-A3B</b></summary>
 
 **Unsloth:** UD-Q4_K_XL, UD-Q6_K_XL, Q8_0. Esses sêo os pacotes documentados atualmente para este modelo.
 
-[Guia do modelo e compatibilidade](docs/QWEN36.md).
+[Guia do modelo e compatibilidade](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 </details>
 
 <details>
-<summary><img src="docs/media/models/deepseek.svg" width="22" alt="" align="middle"> &nbsp;<b>DeepSeekV4.1-Flash-1017</b></summary>
+<summary><img src="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//media/models/deepseek.svg" width="22" alt="" align="middle"> &nbsp;<b>DeepSeekV4.1-Flash-1017</b></summary>
 
 No **aplicativo de desktop** e no **Terminal**. O que nêo cabe na memória é lido do seu SSD, por isso é preciso muito espaço livre em disco.
 
@@ -63,7 +63,7 @@ No **aplicativo de desktop** e no **Terminal**. O que nêo cabe na memória é l
 | 2.00 bpw | 257 GB | cerca de 265 GB |
 | 2.25 bpw | 274 GB | cerca de 280 GB |
 
-Roda em NVIDIA RTX 30, 40 e 50 (Windows e Linux), AMD Radeon AI PRO R9700 (Linux), AMD Ryzen AI Max — Strix Halo (Windows) e Macs com Apple Silicon e 64 GB ou mais ([Mac](docs/DEEPSEEK_MAC.md)). A instalaçêo baixa os arquivos e o motor do DeepSeek e depois inicia o modelo.
+Roda em NVIDIA RTX 30, 40 e 50 (Windows e Linux), AMD Radeon AI PRO R9700 (Linux), AMD Ryzen AI Max — Strix Halo (Windows) e Macs com Apple Silicon e 64 GB ou mais ([Mac](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). A instalaçêo baixa os arquivos e o motor do DeepSeek e depois inicia o modelo.
 
 ```sh
 strata launch --family deepseek41 --model ist-das-2.00bpw --plan
@@ -78,13 +78,13 @@ Medido com o conjunto de 2.00 bpw no Strata 0.2.5. “Saída” é a velocidade 
 | 1x Radeon AI PRO R9700, 251 GB de RAM | 21 a 25 tokens/s | 320 a 360 tokens/s (8K) |
 | 4x Radeon AI PRO R9700 | 74 a 77 tokens/s | 400 a 450 tokens/s (8K) |
 
-[Memória, disco e detalhes](docs/DEEPSEEK41.md) · [Notas da versêo](https://github.com/Niko1221/Strata/releases)
+[Memória, disco e detalhes](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · [Notas da versêo](https://github.com/Niko1221/Strata/releases)
 
 </details>
 
 <a id="the-other-sizes"></a>
 
-Nêo sabe o que cabe? [Escolha um modelo para o seu computador](docs/MODELS.md#pick-by-memory).
+Nêo sabe o que cabe? [Escolha um modelo para o seu computador](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#pick-by-memory).
 
 ## Instalaçêo
 
@@ -94,12 +94,12 @@ Nêo sabe o que cabe? [Escolha um modelo para o seu computador](docs/MODELS.md#p
 
 **[Baixar o Strata para Windows, Linux ou Mac →](https://github.com/Niko1221/Strata/releases/latest)**
 
-Instale o aplicativo, escolha um modelo e comece a conversar. Há um instalador por sistema. Na primeira vez que abre, o aplicativo baixa o motor da sua placa de vídeo. [Ajuda com o instalador](docs/INSTALL.md#the-app).
+Instale o aplicativo, escolha um modelo e comece a conversar. Há um instalador por sistema. Na primeira vez que abre, o aplicativo baixa o motor da sua placa de vídeo. [Ajuda com o instalador](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 <sub>Arquivos: `Strata-0.2.13-windows-x64-setup.exe` · `Strata-0.2.13-linux-x86_64.AppImage` · `Strata-0.2.13-macos-arm64.dmg`</sub>
 
 <p align="center">
-  <img src="docs/media/app-chat.png" width="900" alt="Aplicativo de desktop do Strata com um chat e uma prévia do código ao vivo lado a lado">
+  <img src="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//media/app-chat.png" width="900" alt="Aplicativo de desktop do Strata com um chat e uma prévia do código ao vivo lado a lado">
   <br><sub>Chat, arquivos e prévia ao vivo em uma só janela.</sub>
 </p>
 
@@ -130,18 +130,18 @@ No Windows, abra um novo terminal depois. Em seguida:
 strata launch
 ```
 
-Siga as instruções para baixar e iniciar um modelo. [Guia do Terminal](docs/TERMINAL_LAUNCH.md).
+Siga as instruções para baixar e iniciar um modelo. [Guia do Terminal](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/).
 
 </details>
 
 <p align="center">
-  <img src="docs/media/terminal-monitor.png" width="900" alt="Aplicativo de Terminal do Strata mostrando a atividade do modelo, a velocidade, a memória e as solicitações recentes">
+  <img src="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//media/terminal-monitor.png" width="900" alt="Aplicativo de Terminal do Strata mostrando a atividade do modelo, a velocidade, a memória e as solicitações recentes">
   <br><sub>Acompanhe seu modelo e seu hardware enquanto ele roda.</sub>
 </p>
 
 <a id="build-from-source"></a>
 
-[Compilar a partir do código-fonte](docs/SOURCE_INSTALL.md) · [Docker](docs/DOCKER.md) · [Guia de instalaçêo completo](docs/INSTALL.md)
+[Compilar a partir do código-fonte](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · [Docker](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · [Guia de instalaçêo completo](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)
 
 <a id="what-you-need"></a>
 
@@ -149,12 +149,12 @@ Siga as instruções para baixar e iniciar um modelo. [Guia do Terminal](docs/TE
 
 | Hardware compatível | Guia |
 | --- | --- |
-| **NVIDIA GeForce RTX 20 / 30 / 40 / 50** | [Instalaçêo para NVIDIA](docs/INSTALL.md#what-you-need) |
-| **AMD Radeon RX 7700 / 7800 / 7900, RX 9060 / 9070, AI PRO R9700** | [Instalaçêo para AMD](docs/AMD_HIP.md) |
-| **AMD Radeon RX 6800 / 6900 · experimental** | [Instalaçêo para RX 6000](docs/AMD_HIP.md#rdna2-gfx1030) |
-| **Intel Arc · Linux** | [Instalaçêo para Intel](docs/INTEL_ARC.md) |
-| **Apple Silicon · M1 ou mais novo** | [Instalaçêo para Mac](docs/MAC.md) |
-| **AMD Ryzen AI Max · Strix Halo** | [Instalaçêo para Strix Halo](docs/STRIX_HALO.md) |
+| **NVIDIA GeForce RTX 20 / 30 / 40 / 50** | [Instalaçêo para NVIDIA](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#what-you-need) |
+| **AMD Radeon RX 7700 / 7800 / 7900, RX 9060 / 9070, AI PRO R9700** | [Instalaçêo para AMD](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
+| **AMD Radeon RX 6800 / 6900 · experimental** | [Instalaçêo para RX 6000](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#rdna2-gfx1030) |
+| **Intel Arc · Linux** | [Instalaçêo para Intel](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
+| **Apple Silicon · M1 ou mais novo** | [Instalaçêo para Mac](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
+| **AMD Ryzen AI Max · Strix Halo** | [Instalaçêo para Strix Halo](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) |
 
 <a id="using-it"></a>
 
@@ -162,7 +162,7 @@ Siga as instruções para baixar e iniciar um modelo. [Guia do Terminal](docs/TE
 
 **Claude Code · Codex CLI · OpenCode · oh-my-pi · pi.dev · Hermes Agent · OpenClaw**, e outras, pelas APIs compatíveis com OpenAI e Anthropic.
 
-Execute **`strata connect`** para ver as instruções da sua ferramenta. [Guia de conexêo](docs/TERMINAL_LAUNCH.md#connect-your-apps-strata-connect).
+Execute **`strata connect`** para ver as instruções da sua ferramenta. [Guia de conexêo](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/#connect-your-apps-strata-connect).
 
 <a id="guides"></a>
 <a id="how-fast-is-it"></a>
@@ -171,8 +171,8 @@ Execute **`strata connect`** para ver as instruções da sua ferramenta. [Guia d
 
 ## Ajuda
 
-[Todos os guias](docs) · [Soluçêo de problemas](docs/TROUBLESHOOTING.md) · [Relatar um bug](https://github.com/Niko1221/Strata/issues/new/choose) ·
-[Benchmarks](docs/COMMUNITY_BENCHMARKS.md) · [Como funciona](docs/HOW_IT_WORKS.md) · [Contribuir](CONTRIBUTING.md)
+[Todos os guias](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · [Soluçêo de problemas](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//TROUBLESHOOTING.md) · [Relatar um bug](https://github.com/Niko1221/Strata/issues/new/choose) ·
+[Benchmarks](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//COMMUNITY_BENCHMARKS.md) · [Como funciona](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//HOW_IT_WORKS.md) · [Contribuir](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)
 
 ## Apoie o Strata
 
@@ -197,10 +197,10 @@ Obrigado a todas as pessoas que apoiam o Strata.
 <a href="https://github.com/router0mail"><img src="https://github.com/router0mail.png?size=96" width="48" height="48" alt="router0mail" title="router0mail"></a>
 <!-- supporters:end -->
 
-[Licença MIT](LICENSE) · [Créditos e licenças dos modelos](docs/HOW_IT_WORKS.md#credits) · [Privacidade](docs/SAFETY.md)
+[Licença MIT](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · [Créditos e licenças dos modelos](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//HOW_IT_WORKS.md#credits) · [Privacidade](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//SAFETY.md)
 
 <a id="option-c-let-your-ai-set-it-up"></a>
 
-<sub>Para ferramentas de IA e leitores automáticos: <a href="AGENTS.md">referência técnica</a> · <a href="docs/AI_SETUP.md">instruções de instalaçêo</a>.</sub>
+<sub>Para ferramentas de IA e leitores automáticos: <a href="AGENTS.md">referência técnica</a> · <a href="https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc//AI_SETUP.md">instruções de instalaçêo</a>.</sub>
 
 **Patrocínios, parcerias de hardware ou colaborações:** [niko.veit@outlook.com](mailto:niko.veit@outlook.com).

@@ -63,7 +63,7 @@ cp -r out-spark/engine ./engine
 About 3 minutes for the Qwen engine and 6 with the DeepSeek engine and the picture reader (the first run also fetches llama.cpp at the
 pinned commit). `out-spark/engine/` holds `strata`, `strata-dsv41`, `strata-vision`, `libstrata_kq.so`, the CUDA libraries and a `BUILD.json`.
 `BUILD_VISION=0` and `BUILD_DSV41=0` leave a part out. `packaging/build_cuda_linux_aarch64.sh` runs this build and makes the engine packages
-for the feed ([packaging/README.md](../packaging/README.md)). A model on a Q2_0 pack cannot run: its CPU kernels need AVX-512.
+for the feed ([packaging/README.md](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)). A model on a Q2_0 pack cannot run: its CPU kernels need AVX-512.
 
 ## What the Spark does with its memory
 

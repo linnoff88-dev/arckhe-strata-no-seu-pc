@@ -40,7 +40,7 @@ flag ou arquivo (strata launch, strata connect, install.sh, VRAM, SSD, API).
    qual tamanho da TABELA.md cabe, o comando de instalaçêo do sistema dele e "veja TABELA.md". Variáveis `QT_FAKE_RAM_GB`,
    `QT_FAKE_VRAM_GB`, `QT_FAKE_ARCH`, `QT_FAKE_DISCO_GB` para simular. Nêo precisa de teste rodando (o Nei pediu só documentar),
    mas o script tem de passar `bash -n`.
-6. `README.md` curto (PT): o que é, para quem, os arquivos, link do guia `https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/`,
+6. `https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/` curto (PT): o que é, para quem, os arquivos, link do guia `https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/`,
    link oficial do Strata, aviso "nada aqui foi rodado por nós: é a documentaçêo oficial organizada", e a seçêo
    **"O processo, do início ao fim"** (passos numerados com quem faz: 🧠 você · ⚙️ script · 🤖 IA).
 
@@ -82,8 +82,8 @@ e `~/projetos/ARCKHÉ-design/regras/chamada.md`. Molde de um guia aprovado ontem
 - `<title>` e meta description em PT; 3 `<link rel="alternate" hreflang>` para `/guia/`, `/guia/en/`, `/guia/es/` de
   https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/arckhe-/.
 - Nada de rolagem horizontal em 360 px. Nêo crie en/ nem es/ ainda.
-- README.md: logo abaixo do `# título`, `[![strata-no-seu-pc](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/)`,
-  depois `**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**`, `## O que é` (mesmo parágrafo
+- https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/: logo abaixo do `# título`, `[![strata-no-seu-pc](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/guia/)`,
+  depois `**🇧🇷 [Português](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-strata-no-seu-pc/)**`, `## O que é` (mesmo parágrafo
   do #resumo), `## 📖 Guia de uso` com a URL, e "O processo, do início ao fim".
 
 No fim imprima: lista de arquivos criados, `bash -n ferramentas/qual_tamanho.sh && echo SINTAXE_OK`, `grep -c "{{" guia/index.html` (tem de ser 0)
